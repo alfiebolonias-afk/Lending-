@@ -1,0 +1,6 @@
+{
+  "name": "LoanLedger",
+  "description": "Track borrowed and lent loans, repayment schedules, balances, and payment history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

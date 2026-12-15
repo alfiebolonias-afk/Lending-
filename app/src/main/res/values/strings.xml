@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">LoanLedger</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">Overview</string>
+    <string name="nav_upcoming">Schedule</string>
+    <string name="nav_simulator">Simulator</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">LoanLedger</string>
+    <string name="dashboard_subtitle">Personal &amp; Private Loan Tracker</string>
+    <string name="net_position_label">Net Loan Position</string>
+    <string name="total_borrowed_label">You Owe</string>
+    <string name="total_lent_label">Owed to You</string>
+    <string name="repayment_progress_label">Portfolio Repaid</string>
+    <string name="search_loans_hint">Search by loan title or person…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_borrowed">Borrowed</string>
+    <string name="filter_lent">Lent</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_paid_off">Paid Off</string>
+    <string name="add_loan_fab">Add Loan</string>
+    <string name="empty_loans_title">Your ledger is clear</string>
+    <string name="empty_loans_body">Add a borrowed loan or money you lent to track balances, interest, due dates, and every payment in one place.</string>
+    <string name="empty_loans_cta">Add Your First Loan</string>
+    <string name="empty_filtered_title">No matching loans</string>
+    <string name="empty_filtered_body">Try clearing your search or switching filters.</string>
+
+    <!-- Loan Card & Labels -->
+    <string name="direction_borrowed">Borrowed</string>
+    <string name="direction_lent">Lent</string>
+    <string name="status_paid_off">Paid Off</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="status_due_today">Due Today</string>
+    <string name="remaining_balance">Remaining</string>
+    <string name="original_principal">Original</string>
+    <string name="apr_format">%.2f%% APR</string>
+    <string name="zero_apr">0% Interest</string>
+    <string name="log_payment_action">Log Payment</string>
+    <string name="next_due_prefix">Next due</string>
+
+    <!-- Add / Edit Loan -->
+    <string name="new_loan_title">New Loan</string>
+    <string name="edit_loan_title">Edit Loan</string>
+    <string name="loan_direction_label">Loan Type</string>
+    <string name="direction_i_borrowed">I Borrowed</string>
+    <string name="direction_i_lent">I Lent</string>
+    <string name="loan_title_label">Loan Title</string>
+    <string name="loan_title_placeholder">e.g., Civic Auto Loan</string>
+    <string name="counterparty_borrowed_label">Lender Name</string>
+    <string name="counterparty_lent_label">Borrower Name</string>
+    <string name="counterparty_placeholder">e.g., Chase Bank or Alex Rivera</string>
+    <string name="category_label">Category</string>
+    <string name="principal_label">Principal Amount ($)</string>
+    <string name="apr_label">Annual Interest Rate (% APR)</string>
+    <string name="term_months_label">Term (Months)</string>
+    <string name="frequency_label">Payment Frequency</string>
+    <string name="start_date_label">Start Date</string>
+    <string name="next_due_date_label">Next Due Date</string>
+    <string name="notes_label">Notes (Optional)</string>
+    <string name="estimated_installment_label">Estimated Installment</string>
+    <string name="save_loan_button">Save Loan</string>
+    <string name="update_loan_button">Save Changes</string>
+
+    <!-- Loan Detail -->
+    <string name="loan_detail_title">Loan Details</string>
+    <string name="back_content_desc">Navigate back</string>
+    <string name="edit_loan_content_desc">Edit loan</string>
+    <string name="delete_loan_content_desc">Delete loan</string>
+    <string name="mark_paid_off_button">Mark Paid Off</string>
+    <string name="reopen_loan_button">Reopen Loan</string>
+    <string name="tab_payments">Payments</string>
+    <string name="tab_schedule">Amortization</string>
+    <string name="no_payments_title">No payments logged yet</string>
+    <string name="no_payments_body">Tap Log Payment to record your first installment or lump-sum payment.</string>
+    <string name="delete_loan_confirm_title">Delete this loan?</string>
+    <string name="delete_loan_confirm_body">This permanently removes the loan and all logged payment history from this device.</string>
+    <string name="delete_confirm">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Log Payment Sheet -->
+    <string name="record_payment_title">Log Payment</string>
+    <string name="payment_amount_label">Payment Amount ($)</string>
+    <string name="pay_in_full">Pay in Full</string>
+    <string name="scheduled_amount">Scheduled</string>
+    <string name="payment_date_label">Payment Date</string>
+    <string name="payment_note_label">Note (Optional)</string>
+    <string name="principal_portion">Principal</string>
+    <string name="interest_portion">Interest</string>
+    <string name="new_balance_preview">New Balance</string>
+    <string name="confirm_payment_button">Confirm Payment</string>
+
+    <!-- Schedule Screen -->
+    <string name="schedule_screen_title">Upcoming Schedule</string>
+    <string name="schedule_screen_subtitle">Stay ahead of every due date</string>
+    <string name="monthly_obligation_label">Est. Monthly Outflow</string>
+    <string name="monthly_inflow_label">Est. Monthly Inflow</string>
+    <string name="schedule_empty_title">No upcoming due dates</string>
+    <string name="schedule_empty_body">All your tracked loans are settled or none have been added yet.</string>
+
+    <!-- Simulator Screen -->
+    <string name="simulator_screen_title">Payoff Simulator</string>
+    <string name="simulator_screen_subtitle">See how extra payments cut interest &amp; time</string>
+    <string name="select_loan_label">Select Active Loan</string>
+    <string name="extra_payment_label">Extra Monthly Payment</string>
+    <string name="months_saved_label">Time Saved</string>
+    <string name="interest_saved_label">Interest Saved</string>
+    <string name="new_payoff_date_label">Projected Payoff</string>
+    <string name="simulator_empty_title">Add an active loan to simulate</string>
+    <string name="simulator_empty_body">Create an active loan with a balance to model extra payments and payoff speed.</string>
+</resources>
